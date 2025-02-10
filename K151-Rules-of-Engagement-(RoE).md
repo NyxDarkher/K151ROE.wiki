@@ -189,4 +189,6 @@ NEW: Attacking clan buildings results in an automatic outlaw status, without the
 Status Removal
 To remove outlaw status, the offender must go through the tribunal process, where their case will be reviewed, and if all necessary conditions are met, the status will be removed.
 
+- See the [List of Outlaws](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
+
 ---------------------------
