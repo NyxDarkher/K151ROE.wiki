@@ -4,7 +4,7 @@ So you're new to Total Battle Kingdom 151 (K151) and you're wondering where to s
 
 1. Get familiar with the [K151 Rules of Engagement (RoE)](https://github.com/NyxDarkher/K151ROE/wiki/K151-Rules-of-Engagement-(RoE));
 2. Find yourself a good, active clan;
-3. Join [some useful chat channels](https://github.com/NyxDarkher/K151ROE/wiki/Official-Chat-Channels-of-K151); 
+3. Join [Official Chat Channels of K151](https://github.com/NyxDarkher/K151ROE/wiki/Official-Chat-Channels-of-K151); 
 
 And Enjoy the game!
 
