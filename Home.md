@@ -13,7 +13,7 @@ ____________________________________
 ## You can find out about each of these and more on this Wiki.
 
 Additional useful information
-* 
+* [Active Judges K151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
 * [Macage's original site](https://github.com/gamer646/tb-k151/wiki/)
 ___________________________________
 ## Note
