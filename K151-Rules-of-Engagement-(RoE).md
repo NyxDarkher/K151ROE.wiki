@@ -159,9 +159,9 @@ You, or your champion, may (scout &) attack the player who attacked you - once f
 ---------------------------
 
 # Dispute Process #
-Players should first attempt to resolve the dispute between themselves.
-If they can't agree, involve relevant clan diplomats.
-If they cannot find a solution, you may request the King's Court to determine the matter.
+1. Players should first attempt to resolve the dispute between themselves.
+2. If they can't agree, involve relevant clan diplomats.
+3. If they cannot find a solution, you may request the King's Court to determine the matter.
 
 ---------------------------
 
@@ -175,6 +175,8 @@ The King's Court will only determine the matter if:
 - all relevant event reports are accessible (so ensure these are saved).
 
 The King's Court acts on behalf of the King and its decisions are non-negotiable, so it makes sense to resolve any issues between yourself. The King's Court may issue an order for compensation to be paid and/or the outlawing of players & clans.
+
+- See the [List of Active Judges in K151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
 
 ---------------------------
 
