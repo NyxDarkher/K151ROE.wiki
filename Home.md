@@ -10,14 +10,14 @@ And Enjoy the game!
 
 ____________________________________
 
-You can find out about each of these and more on this Wiki.
+## You can find out about each of these and more on this Wiki.
 
 Additional useful information
 [Outlawed players and clans](https://github.com/gamer646/tb-k151/wiki/Outlawed-players-&-clans)
 [History of the K151 Royalty](https://github.com/gamer646/tb-k151/wiki/History-of-the-K151-Royalty)
 
 ___________________________________
-### Note
+## Note
 We would like to express our sincere gratitude to Player [SKY] Macage, who played a crucial role in the organization and administration of Kingdom 151. His impeccable work in guiding the Kings, managing the chats, and overseeing the Tribunal was essential to the smooth operation of our kingdom.
 His dedication and commitment have not gone unnoticed and were fundamental to improving the experience of all members. We are deeply grateful for all the effort and exemplary leadership. Kingdom 151 is a better place thanks to your work.
 
