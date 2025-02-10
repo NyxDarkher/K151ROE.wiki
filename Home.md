@@ -14,7 +14,7 @@ ____________________________________
 
 Additional useful information
 * 
-* [Macage Original Site](https://github.com/gamer646/tb-k151/wiki/)
+* [Macage's original site](https://github.com/gamer646/tb-k151/wiki/)
 ___________________________________
 ## Note
 We would like to express our sincere gratitude to Player [SKY] Macage, who played a crucial role in the organization and administration of Kingdom 151. His impeccable work in guiding the Kings, managing the chats, and overseeing the Tribunal was essential to the smooth operation of our kingdom.
