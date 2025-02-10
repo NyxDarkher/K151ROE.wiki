@@ -19,6 +19,7 @@ ___________________________________
 ### Note
 We would like to express our sincere gratitude to Player [SKY] Macage, who played a crucial role in the organization and administration of Kingdom 151. His impeccable work in guiding the Kings, managing the chats, and overseeing the Tribunal was essential to the smooth operation of our kingdom.
 His dedication and commitment have not gone unnoticed and were fundamental to improving the experience of all members. We are deeply grateful for all the effort and exemplary leadership. Kingdom 151 is a better place thanks to your work.
+
 Thank you so much, Macage!
 ___________________________________
 
