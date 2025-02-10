@@ -1,7 +1,7 @@
 --------- | NOVA | ---------
 
-######  10/02/2025
-###### Chat: ***K151 Outlaws
+10/02/2025
+Chat: ***K151 Outlaws
 
 ### List of Outlaws 
 
