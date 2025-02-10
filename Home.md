@@ -5,7 +5,8 @@ So you're new to Total Battle Kingdom 151 (K151) and you're wondering where to s
 1. Get familiar with the [K151 Rules of Engagement (RoE)](https://github.com/gamer646/tb-k151/wiki/Rules-of-Engagement-for-K151-(Edition:-KING-OF-THE-SKY));
 2. Find yourself a good, active clan;
 3. Join [some useful chat channels](https://github.com/gamer646/tb-k151/wiki/Official-(and-other-useful)-Chat-Channels-of-K151); 
-#### And Enjoy the game!
+
+And Enjoy the game!
 
 ____________________________________
 
