@@ -14,6 +14,7 @@ ____________________________________
 
 Additional useful information
 * [Active Judges K151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
+* [List of Outlaws](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
 * [Macage's original site](https://github.com/gamer646/tb-k151/wiki/)
 ___________________________________
 ## Note
