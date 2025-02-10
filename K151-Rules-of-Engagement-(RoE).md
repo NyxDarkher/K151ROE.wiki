@@ -5,7 +5,7 @@
 
 ------------------------------------
 
-#1. Key Principles #
+# 1. Key Principles #
 - Treat all players with respect and courtesy. Threats and harassing messages of any kind are strictly prohibited.
 - K151 is currently at peace, so attacks on other players within K151 outside of CoT are generally not allowed.
 - This peace is to ensure that players and clans grow strong and focus on the threat from other Kingdoms.
