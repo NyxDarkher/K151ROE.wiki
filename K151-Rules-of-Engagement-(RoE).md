@@ -36,7 +36,7 @@ Attacks including scouting. Clan marches on another player's city (but not on ho
 
 # 4. Clan responsibilities #
 Clans must:
-- register themselves in the chat 'K151 Clans',
+- declare in the clan description that they follow ROE,
 - nominate at least one diplomat of leader or superior rank on their clan page,
 - train their clan on these ROE, and
 - actively participate, in good faith, in the dispute process.
