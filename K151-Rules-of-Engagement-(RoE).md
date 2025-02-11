@@ -100,7 +100,7 @@ The clan that summoned the resource has the right to take any necessary action a
 Exceptions:
 - If the resource has been explicitly donated to another player or clan, with clear proof of the donation.
 .
-- If the creator of the resource has posted its coordinates in the DONATION chat, which implies that it has been donated to the kingdom.
+- If the creator of the resource has posted its coordinates in the '***K151 Donation' chat, which implies that it has been donated to the kingdom.
 
 ---------------------------
 
@@ -110,9 +110,10 @@ If you find a Dragon Mound or Wellspring:
 - start mining it within 1 hour of registration (or it will be considered forfeited).
 
 You register them as follows:
-- Dragon Mounds in chat 'K151 Gold', or
-- Wellsprings in chat 'K151 WS', by
-(We recommend posting only the ‘Y’ coordinate to avoid attacks from other Kingdoms. However, both the link and the Y coordinate are valid)
+- Dragon Mounds in chat '***K151 Gold', or
+- Wellsprings in chat '***K151 WS', by
+
+**We recommend posting only the ‘Y’ coordinate to avoid attacks from other Kingdoms. However, both the link and the Y coordinate are valid**
 
 A maximum of 1 Dragon Mound and 1 Wellspring registration can be made by an individual player in any 24 hour period. Registrations are personal and may not be transferred. If you have validly registered a DM or WS you (or your champion) may remove any player illegally occupying that registered tile.
 
