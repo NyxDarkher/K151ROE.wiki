@@ -120,11 +120,12 @@ A maximum of 1 Dragon Mound and 1 Wellspring registration can be made by an indi
 ---------------------------
 
 # 8. Resource Donation Regulations #
-NEW: A designated chat, “K151 Donation”, has been created for donating resources to the kingdom. Any citizen of K151 may share coordinates here for any resource mine they have created, indicating it as a donation. By doing so, the player relinquishes ownership rights, and the mine will be considered wild RSS under the existing wild RSS rules in the kingdom.
-For gold mines, they will be treated under DM rules, requiring the mine to be registered in the chat “K151 Gold” prior to occupation and subject to all DM rules.
+A designated chat, “***K151 Donation”, has been created for donating resources to the kingdom. Any citizen of K151 may share coordinates here for any resource mine they have created, indicating it as a donation. By doing so, the player relinquishes ownership rights, and the mine will be considered wild RSS under the existing wild RSS rules in the kingdom.
+For gold mines, they will be treated under DM rules, requiring the mine to be registered in the chat “***K151 Gold” prior to occupation and subject to all DM rules.
 
-Note: This rule does not affect privately created RSS or compensation payments. It only applies to resource mines donated publicly with no specific recipient in mind. 
+**Note:** This rule does not affect privately created RSS or compensation payments. It only applies to resource mines donated publicly with no specific recipient in mind. 
 The new rule is designed to protect citizens who occupy donated RSS, in line with the ROE.
+
 
 ---------------------------
 
