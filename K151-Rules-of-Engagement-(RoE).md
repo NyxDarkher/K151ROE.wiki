@@ -95,7 +95,7 @@ Wild RSS: (except as above) first launched, first served. All levels (including 
 
 # 6B Clan-Limited Resource Protection #
 It is strictly prohibited to attack or steal monsters summoned by a clan during special events. These monsters are considered Clan-Limited Resources, and only members of the summoning clan have the right to engage them and claim their rewards.
-The clan that summoned the resource has the right to take any necessary action against those attempting to steal or interfere with the resource. Screenshots must be taken as proof of the violation for further action
+The clan that summoned the resource has the right to take any necessary action against those attempting to steal or interfere with the resource. **Screenshots must be taken as proof of the violation for further action**
 
 Exceptions:
 - If the resource has been explicitly donated to another player or clan, with clear proof of the donation.
