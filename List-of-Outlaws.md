@@ -1,8 +1,7 @@
 --------- | NOVA | ---------
 
-######  10/03/2025 ########
-##### List of Outlaws ######
-
+# List of Outlaws #
+Update: 10/03/2025
 
 Ativos:
 * [SKY] Feli. WANTED
