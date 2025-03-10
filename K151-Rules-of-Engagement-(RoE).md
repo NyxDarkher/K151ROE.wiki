@@ -205,7 +205,7 @@ Clans in K151 cannot recruit, shelter, or support players marked as Outlaws. Hel
 * The Outlaw complies with the Kingdom's current rules and settles their debt with the King's Court to have their Outlaw status removed.
 
 * **Status Removal**
-To remove outlaw status, the offender must go through the tribunal process, where their case will be reviewed, and if all necessary conditions are met, the status will be removed.
+- To remove outlaw status, the offender must go through the tribunal process, where their case will be reviewed, and if all necessary conditions are met, the status will be removed.
 
 - See the [List of Outlaws](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
 
