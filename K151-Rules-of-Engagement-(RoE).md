@@ -1,7 +1,7 @@
 --------- | K151 ROE | ---------
 
-- King: [SKY] Jamaica
-- Update: 09/02/2025
+- King: [UWA] Jamaica
+- Update: 10/03/2025
 
 ------------------------------------
 
@@ -104,7 +104,7 @@ Exceptions:
 
 ---------------------------
 
-# 7. Dragon Mounds and Wellsprings #
+# 7A. Dragon Mounds and Wellsprings #
 If you find a Dragon Mound or Wellspring:
 - register it before mining, and
 - start mining it within 1 hour of registration (or it will be considered forfeited).
@@ -116,6 +116,17 @@ You register them as follows:
 **We recommend posting only the ‘Y’ coordinate to avoid attacks from other Kingdoms. However, both the link and the Y coordinate are valid**
 
 A maximum of 1 Dragon Mound and 1 Wellspring registration can be made by an individual player in any 24 hour period. Registrations are personal and may not be transferred. If you have validly registered a DM or WS you (or your champion) may remove any player illegally occupying that registered tile.
+
+---------------------------
+
+# 7B. LIMITED EVENT RSS #
+During special 'Limited Resource Gathering' events, the following rules will apply:
+
+- Event Resources (RSS) will follow the same rules as wild RSS, meaning the first to arrive has the right to use the location.
+- Attacks on occupied RSS within region 151, including event RSS, remain strictly prohibited.
+- Any event RSS that appears within a clan's territory will belong exclusively to that clan.
+
+ATTENTION! Event mining requires full attention! We will be targeted by other kingdoms. Stay vigilant and protect your resources.
 
 ---------------------------
 
@@ -185,10 +196,15 @@ The King's Court acts on behalf of the King and its decisions are non-negotiable
 # Outlaws #
 Individuals or clans that consistently break these ROE or refuse to abide by an order of the King (or the King's Court) are given outlaw status, which is notified in the '***K151 Outlaws' chat. Outlaws are not protected by the ROE.
 
-Automatic Status
-NEW: Attacking clan buildings results in an automatic outlaw status, without the need for prior judgment. The offender will be immediately marked as an outlaw according to the established rules.
+* **Automatic Status**
+Attacking clan buildings results in an automatic outlaw status, without the need for prior judgment. The offender will be immediately marked as an outlaw according to the established rules.
 
-Status Removal
+Clans in K151 cannot recruit, shelter, or support players marked as Outlaws. Helping an Outlaw in any way may result in the clan being declared illegal by the King's Court. Unless:
+* It notifies the King's Court in advance;
+* The clan takes full responsibility for the Outlaw’s actions during this period;
+* The Outlaw complies with the Kingdom's current rules and settles their debt with the King's Court to have their Outlaw status removed.
+
+* **Status Removal**
 To remove outlaw status, the offender must go through the tribunal process, where their case will be reviewed, and if all necessary conditions are met, the status will be removed.
 
 - See the [List of Outlaws](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
