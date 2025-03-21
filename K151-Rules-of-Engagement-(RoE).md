@@ -4,7 +4,7 @@
 --------- | K151 ROE | ---------
 
 - King: [UWA] Jamaica
-- Update: 10/03/2025
+- Update: 21/03/2025
 
 ------------------------------------
 
@@ -80,7 +80,16 @@ As such, even during COT, it is prohibited to attack any player with might over 
 
 ---------------------------
 
-# 5D. COT and other Kingdoms #
+# 5.D. The 'Faron' Rule #
+To ensure fairness and balance in the electoral system of Kingdom 151, the use of the Hero Faron is strictly prohibited within the kingdom.
+
+* Any player caught using Faron in the lands of 151 will be immediately subject to AUTOMATIC ILLEGALIZATION, with no prior warning required.
+
+This measure aims to maintain the integrity of the electoral process and prevent unfair advantages that could compromise the kingdom’s governance.
+
+---------------------------
+
+# 5.E. COT and other Kingdoms #
 Rules 5A to 5C do NOT apply to cities outside of K151 which can be attacked freely both in and out of COT (however if the city is in a Kingdom that is a party to the Inter-Kingdom FairPlay Agreement, the player must be above 100k might) - attacks on cities outside of K151 count towards your COT tournament score.
 
 ---------------------------
