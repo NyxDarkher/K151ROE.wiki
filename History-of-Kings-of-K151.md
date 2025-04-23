@@ -28,7 +28,7 @@ ______________________________
 
 The reign of Aphrodite was known as a New Dawn in Kingdom 151. Her rise to the throne marked a shift in leadership, bringing fresh energy and new perspectives to the kingdom. Despite initial discontent from the previous king, who had lost the election, Aphrodite stood firm, leading her rule with calm determination and clarity.
 
-Her time in power was peaceful and focused on structural development, particularly in the evolution of the RoE (Rules of Engagement), and the beginning of a process of integration and unity among the kingdom's clans. Though tensions and disagreements did arise, many were resolved quietly and diplomatically, without escalating into public drama — a testament to the growing maturity of the realm.
+Her time in power was peaceful and focused on structural development, particularly in the evolution of the RoE (Rules of Engagement), and the beginning of a process of integration and unity among the kingdom's clans. Though tensions and disagreements did arise, many were resolved quietly and diplomatically, without escalating into public drama.
 
 Aphrodite's reign represented a phase of renewal, where the kingdom began to walk a path of cohesion and mutual respect. A sovereign who shone brightly at the dawn of a new era.
 
