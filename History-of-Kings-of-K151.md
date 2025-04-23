@@ -64,7 +64,11 @@ The reign of King of the SKY was marked by controversy, and considered illegitim
 
 His term began amid the residual chaos left by the invading players, further deepening the instability. He also clashed with the Royal Tribunal, interfering in several judicial cases — actions not aligned with the ROE — and even proposed its complete dissolution. In the end, he implemented only a few minor changes to the RoE.
 
-His rule is remembered as a period of tension and controversy, marked more by division than progress. Nevertheless, King of the SKY demonstrated strong strategic coordination and internal organization within his clan, which provided momentary political stability
+Between the reigns of [GOD] King Kong (The Warrior King) and [SKY] King of the SKY (The Faron King), during a period of great chaos in Kingdom 151, the Royal Court became the target of unfounded accusations of corruption.
+
+Amid growing chaos and instability caused by invaders and internal tensions, a serious accusation emerged: alleged corruption within the Royal Court. Baseless claims suggested that judges were receiving resources or favors in exchange for favorable rulings toward certain players. While the judges worked voluntarily, without compensation or demands, under immense pressure to maintain order, they still faced public defamation with no supporting evidence. No proof was ever presented, and it was nothing more than misinformation and slander, fueled by political tensions and discontent. The smear campaign unjustly tarnished the image of the Court, leaving deep scars on its legitimacy in the eyes of some — despite the complete lack of factual basis.
+
+The reign of King of the SKY is remembered as a period of tension and controversy, marked more by division than progress. Nevertheless, King of the SKY demonstrated strong strategic coordination and internal organization within his clan, which provided momentary political stability
 ______________________________
 
 11. **[SKY] Naja** _(The Prosperous King)_
