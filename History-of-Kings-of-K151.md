@@ -8,37 +8,37 @@ ______________________________
 1. **[TJG] BamBam** _(The Founding Flame)_
 - Unknow
 
-Como o primeiro rei, BamBam é lembrado como o criador da primeira ROE, estabelecendo as bases da administração e da organização interna do Reino 151. Seu reinado, embora pouco documentado, é essencial na fundação do reino.
+As the first king, BamBam is remembered as the creator of the first ROE, establishing the foundations of administration and internal organization in Kingdom 151. His reign, though sparsely documented, is essential to the kingdom’s foundation.
 ______________________________
 
 2. **[  ] king Shadow storm**
 - Between 4 April 2024 and 17 May 2024
 
-O reinado de King Shadow Storm é envolto em mistério. Não há muitas informações sobre suas ações ou o impacto de sua liderança, mas ele é lembrado como o segundo monarca do Reino 151.
+The reign of King Shadow Storm is shrouded in mystery. There is little information about his actions or the impact of his leadership, but he is remembered as the second monarch of Kingdom 151.
 ______________________________
 
 3. **[SKY] KİNG of the SKY** _(The Architect)_
 - Between 17 April 2024 and 9 May 2024
 
-No primeiro mandato, King of the SKY foi responsável por aprimorar a ROE em colaboração com outros clãs, buscando uma maior eficiência na administração do Reino 151. Seu trabalho foi importante para o fortalecimento da estrutura governamental.
+In his first term, King of the SKY was responsible for enhancing the ROE in collaboration with other clans, seeking greater efficiency in the administration of Kingdom 151. His work was important for strengthening the governmental structure.
 ______________________________
 
 4. [  ] Doc _(The Great)_
 - Between 9 May 2024 and 22 May 2024
 
-Doc é amplamente lembrado com carinho pelos residentes do Reino 151 por ser um monarca justo e dedicado. Seu reinado foi focado no aprimoramento da ROE e na estabilidade administrativa do reino. Ele sempre demonstrou compromisso com o bem-estar dos jogadores e com o progresso do reino, deixando uma marca positiva duradoura no coração dos seus súditos.
+Doc is widely remembered with affection by the residents of Kingdom 151 for being a fair and dedicated monarch. His reign focused on improving the ROE and ensuring administrative stability within the kingdom. He consistently demonstrated a commitment to the well-being of the players and the progress of the realm, leaving a lasting positive mark in the hearts of his subjects.
 ______________________________
 
 5. **[TJG] BamBam**
 - Between 22 May 2024 and 2 June 2024
 
-BamBam, em seu retorno ao trono, foi altamente valorizado pelos residentes originais por seu papel na consolidação das bases do Reino 151. Durante este segundo mandato, ele promoveu melhorias significativas na ROE e impulsionou o desenvolvimento do reino, sempre com uma visão estratégica para o crescimento e a coesão entre os clãs.
+BamBam, in his return to the throne, was highly valued by the original residents for his role in consolidating the foundations of Kingdom 151. During this second term, he promoted significant improvements to the ROE and drove the kingdom’s development, always with a strategic vision for growth and cohesion among clans.
 ______________________________
 
 6. **[SKY] KİNG of the SKY**
 - Between 2 June 2024 and 14 June 2024
 
-No segundo mandato, King of the SKY continuou a promover melhorias na ROE, mas enfrentou desafios devido a tensões internas e divisões políticas. A polarização entre os clãs foi um tema recorrente, o que dificultou a manutenção de uma coesão interna durante esse período, embora ele tenha feito esforços para conter esses conflitos.
+In his second term, King of the SKY continued to promote improvements to the ROE, but faced challenges due to internal tensions and political divisions. Polarization among clans was a recurring theme, which made it difficult to maintain internal cohesion during this period, although he made efforts to contain these conflicts.
 ______________________________
 
 7. **[TJG] Aphrodite** _(The Queen of the New Dawn)_
