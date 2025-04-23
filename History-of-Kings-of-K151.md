@@ -23,8 +23,14 @@ ______________________________
 6. **[SKY] KİNG of the SKY**
 - Between 2 June 2024 and 14 June 2024
 
-7. **[TJG] Aphrodite**
+7. **[TJG] Aphrodite** _(The Queen of the New Dawn)_
 - Between 14 June 2024 and 8 July 2024
+
+The reign of Aphrodite was known as a New Dawn in Kingdom 151. Her rise to the throne marked a shift in leadership, bringing fresh energy and new perspectives to the kingdom. Despite initial discontent from the previous king, who had lost the election, Aphrodite stood firm, leading her rule with calm determination and clarity.
+
+Her time in power was peaceful and focused on structural development, particularly in the evolution of the RoE (Rules of Engagement), and the beginning of a process of integration and unity among the kingdom's clans. Though tensions and disagreements did arise, many were resolved quietly and diplomatically, without escalating into public drama — a testament to the growing maturity of the realm.
+
+Aphrodite's reign represented a phase of renewal, where the kingdom began to walk a path of cohesion and mutual respect. A sovereign who shone brightly at the dawn of a new era.
 
 8. **[FFT] FanFckinTastic** _(The Iron Queen)_
 - Between 8 June 2024 and 15 August 2024
@@ -33,7 +39,7 @@ The reign of FanFckinTastic was relatively calm but not without challenges. Duri
 
 Towards the end of his reign, "troll" players began invading the kingdom, creating instability and disorder. Rumors circulated that these players might have been hired specifically to destabilize the kingdom, possibly by an influential player, with the goal of causing the fall of the Crown and regaining control of the power. However, these allegations were never confirmed and remain mere speculations about the events of that period.
 
-The true intensification of the crisis, however, would not occur until the rise of the next monarch, when the situation worsened even further. Although FanFckinTastic’s reign was marked by relative calm and strong diplomatic efforts behind the scenes, the seeds of instability were planted for the future.
+The true intensification of the crisis, however, would not occur until the rise of the next monarch, when the situation worsened even further. Although FanFckinTastic’s reign was marked by relative calm, with a strong behind-the-scenes diplomatic role, the seeds of instability were planted for the future.
 
 9. **[GOD] King Kong** _(The Warrior King)_
 - Between 15 August 2024 and 26 August 2024
