@@ -26,20 +26,62 @@ ______________________________
 7. **[TJG] Aphrodite**
 - Between 14 June 2024 and 8 July 2024
 
-8. **[FFT] FanFckinTastic**
+8. **[FFT] FanFckinTastic** _(The Iron Queen)_
 - Between 8 June 2024 and 15 August 2024
+The reign of FanFckinTastic was relatively calm but not without challenges. During his rule, Kingdom 151 experienced a series of internal conflicts, mainly caused by disputes between clans. Although tense, many of these disagreements never became public, as the kingdom had always relied on shadow agents, diplomats who worked silently and strategically behind the scenes to resolve disputes and prevent escalation. These agents were crucial in ensuring that the conflicts did not turn into open wars, maintaining the kingdom’s stability and unity during times of tension.
 
-9. **[GOD] King Kong**
+Towards the end of his reign, "troll" players began invading the kingdom, creating instability and disorder. Rumors circulated that these players might have been hired specifically to destabilize the kingdom, possibly by an influential player, with the goal of causing the fall of the Crown and regaining control of the power. However, these allegations were never confirmed and remain mere speculations about the events of that period.
+
+The true intensification of the crisis, however, would not occur until the rise of the next monarch, when the situation worsened even further. Although FanFckinTastic’s reign was marked by relative calm and strong diplomatic efforts behind the scenes, the seeds of instability were planted for the future.
+
+9. **[GOD] King Kong** _(The Warrior King)_
 - Between 15 August 2024 and 26 August 2024
 
-10. **[SKY] KİNG of the SKY**
+King Kong's reign was marked by a chaotic period, when "troll" players invaded the kingdom, causing confusion and disorder. It is speculated that these players were hired by an influential and well-known player in 151 to create instability in King Kong's reign. However, nothing has been proven, and it remains mere rumor.
+
+King Kong was also the founder of a combat and defense task force, whose goals, in addition to defending the kingdom, included searching for gold bars in other realms to expand the Kingdom 151's public treasury, as well as acquiring silver and other resources. This task force later became a cooperative of warriors, known as Strike Force.
+
+10. **[SKY] KİNG of the SKY** _(The Faron King)_
 - Between 26 August 2024 and 30 September
 
-11. **[SKY] Naja**
+The reign of King of the SKY was marked by controversy, and considered illegitimate by many due to low representativeness in the election. Most of the Senate was filled with members of his own clan, aided by questionable tactics such as the use of Hero Faron (which increased voting power) and CP Races to boost ally scores. These strategies raised concerns and divided opinions among the kingdom's clans.
+
+His term began amid the residual chaos left by the invading players, further deepening the instability. He also clashed with the Royal Tribunal, interfering in several judicial cases — actions not aligned with the ROE — and even proposed its complete dissolution. In the end, he implemented only a few minor changes to the RoE.
+
+His rule is remembered as a period of tension and controversy, marked more by division than progress. Nevertheless, King of the SKY demonstrated strong strategic coordination and internal organization within his clan, which provided momentary political stability
+
+11. **[SKY] Naja** _(The Prosperous King)_
 - Between 30 September 2024 and 04 January 2025
 
-12. **[LGN] Mullen**
+Naja’s reign was widely approved by the clans of Kingdom 151 and is remembered as a period of prosperity, strong development, and internal stability. His leadership brought notable improvements in administrative organization and player unity.
+
+Also holds the distinction of being the longest-reigning monarch in Kingdom 151’s history, solidifying his legacy as a capable and successful ruler.
+
+12. **[LGN] Mullen** _(The Benevolent King)_
 - Between 4 January 2025 and 9 February 2025
 
-13. **[SKY] Jamaica**
-- Between 9 February 2025 - PRESENT
+Mullen's reign was one of the most peaceful and prosperous periods in the history of Kingdom 151. During his rule, the kingdom experienced unity and significant advancements in various areas, with a focus on internal cohesion and growth. The atmosphere was one of harmony and teamwork, reflecting his ability to maintain stability and propel the clans toward a more collaborative and organized future.
+
+Mullen stood out for his commitment to valuing and supporting all administrative collaborators in the kingdom. Throughout his reign, he constantly praised and rewarded the efforts of those who contributed to the maintenance and progress of the kingdom, creating an environment of recognition and encouragement.
+
+He maintained a climate of mutual respect among the clans, creating a space where differences were respected, and decisions were made by consensus. His reign was marked by few internal conflicts, and he worked tirelessly to ensure that all clans felt a part of building a prosperous future for Kingdom 151.
+
+A just king, whose ability to foster unity and a team spirit was key to the success of this period. He left an indelible mark on Kingdom 151, being remembered as a leader who knew how to unite and value everyone around him.
+
+13. **[SKY] Jamaica** _(The Last Legitimate King)_
+- Between 9 February 2025 - March 2025.
+
+He reigned during a time marked by collective participation and shared decision-making among the clans. King Jamaica was the last sovereign chosen through fair and representative voting, before power was consolidated by a single dominant clan.
+
+Though his reign ended with controversy — including the distribution of gold bars to a select group of allies — this act was, according to records of the time, intended as a gift to the most dedicated contributors to the kingdom’s resource efforts.
+
+Nevertheless, his legitimacy remains undisputed, and his memory stands as a symbol of the last truly representative rule in the history of Kingdom 151.
+
+14. **[BAD] GasDoc** _(The Usurper)_
+- March 2025 - PRESENT
+
+GasDoc ascended to the throne through an election with little representation, as most of the Senate seats were occupied by members of his own clan, ensuring his victory. 
+
+His reign has been marked by the absence of clear projects for the kingdom's administration and a lack of effort to maintain or improve the structures and administrative culture built over the previous year.
+
+During his reign, all judges resigned, largely due to the lack of royal support, which led to further uncertainty and instability in the kingdom. Additionally, many of the founding clans — born in 151 and the pillars of the kingdom’s creation — chose to leave, seeking a new home elsewhere.
