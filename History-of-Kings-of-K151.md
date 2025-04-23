@@ -71,12 +71,14 @@ Amid growing chaos and instability caused by invaders and internal tensions, a s
 The reign of King of the SKY is remembered as a period of tension and controversy, marked more by division than progress. Nevertheless, King of the SKY demonstrated strong strategic coordination and internal organization within his clan, which provided momentary political stability
 ______________________________
 
-11. **[SKY] Naja** _(The Prosperous King)_
+11. **[SKY] Naja** _(The Golden Queen)_
 - Between 30 September 2024 and 04 January 2025
 
-Naja’s reign was widely approved by the clans of Kingdom 151 and is remembered as a period of prosperity, strong development, and internal stability. His leadership brought notable improvements in administrative organization and player unity.
+Naja’s reign was widely praised by the clans of Kingdom 151 and is remembered as a period of prosperity, strong development, and internal stability. Her leadership brought notable improvements in administrative organization and player unity, creating a more cohesive and collaborative environment.
 
-Also holds the distinction of being the longest-reigning monarch in Kingdom 151’s history, solidifying his legacy as a capable and successful ruler.
+Naja also holds the distinction of being the monarch with the longest reign in Kingdom 151’s history — solidifying her legacy as a capable and successful ruler. She guided the kingdom through a period of healing and renewal after times of tension and conflict, earning the trust and admiration of a vast majority of the realm.
+
+Her reign stands as a symbol of balance, cooperation, and growth — a golden chapter in the history of Kingdom 151.
 ______________________________
 
 12. **[LGN] Mullen** _(The Benevolent King)_
