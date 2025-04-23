@@ -5,28 +5,40 @@
 ______________________________
 
 
-1. **[TJG] BamBam**
+1. **[TJG] BamBam** _(The Founding Flame)_
 - Unknow
+
+Como o primeiro rei, BamBam é lembrado como o criador da primeira ROE, estabelecendo as bases da administração e da organização interna do Reino 151. Seu reinado, embora pouco documentado, é essencial na fundação do reino.
 ______________________________
 
 2. **[  ] king Shadow storm**
 - Between 4 April 2024 and 17 May 2024
+
+O reinado de King Shadow Storm é envolto em mistério. Não há muitas informações sobre suas ações ou o impacto de sua liderança, mas ele é lembrado como o segundo monarca do Reino 151.
 ______________________________
 
-3. **[SKY] KİNG of the SKY**
+3. **[SKY] KİNG of the SKY** _(The Architect)_
 - Between 17 April 2024 and 9 May 2024
+
+No primeiro mandato, King of the SKY foi responsável por aprimorar a ROE em colaboração com outros clãs, buscando uma maior eficiência na administração do Reino 151. Seu trabalho foi importante para o fortalecimento da estrutura governamental.
 ______________________________
 
-4. [  ] Doc
+4. [  ] Doc _(The Great)_
 - Between 9 May 2024 and 22 May 2024
+
+Doc é amplamente lembrado com carinho pelos residentes do Reino 151 por ser um monarca justo e dedicado. Seu reinado foi focado no aprimoramento da ROE e na estabilidade administrativa do reino. Ele sempre demonstrou compromisso com o bem-estar dos jogadores e com o progresso do reino, deixando uma marca positiva duradoura no coração dos seus súditos.
 ______________________________
 
 5. **[TJG] BamBam**
 - Between 22 May 2024 and 2 June 2024
+
+BamBam, em seu retorno ao trono, foi altamente valorizado pelos residentes originais por seu papel na consolidação das bases do Reino 151. Durante este segundo mandato, ele promoveu melhorias significativas na ROE e impulsionou o desenvolvimento do reino, sempre com uma visão estratégica para o crescimento e a coesão entre os clãs.
 ______________________________
 
 6. **[SKY] KİNG of the SKY**
 - Between 2 June 2024 and 14 June 2024
+
+No segundo mandato, King of the SKY continuou a promover melhorias na ROE, mas enfrentou desafios devido a tensões internas e divisões políticas. A polarização entre os clãs foi um tema recorrente, o que dificultou a manutenção de uma coesão interna durante esse período, embora ele tenha feito esforços para conter esses conflitos.
 ______________________________
 
 7. **[TJG] Aphrodite** _(The Queen of the New Dawn)_
