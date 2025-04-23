@@ -60,7 +60,7 @@ ______________________________
 10. **[SKY] KİNG of the SKY** _(The Faron King)_
 - Between 26 August 2024 and 30 September
 
-The reign of King of the SKY was marked by controversy, and considered illegitimate by many due to low representativeness in the election. Most of the Senate was filled with members of his own clan, aided by questionable tactics such as the use of Hero Faron (which increased voting power) and CP Races to boost ally scores. These strategies raised concerns and divided opinions among the kingdom's clans.
+The reign of King of the SKY was marked by controversy, and considered illegitimate by many due to low representativeness in the election. Most of the Senate was filled with members of his own clan, aided by questionable tactics such as the use of Hero Faron (which increased voting power) and "CP Run" to boost ally scores. These strategies raised concerns and divided opinions among the kingdom's clans.
 
 His term began amid the residual chaos left by the invading players, further deepening the instability. He also clashed with the Royal Tribunal, interfering in several judicial cases — actions not aligned with the ROE — and even proposed its complete dissolution. In the end, he implemented only a few minor changes to the RoE.
 
