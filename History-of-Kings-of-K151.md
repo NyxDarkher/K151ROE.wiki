@@ -28,6 +28,7 @@ ______________________________
 
 8. **[FFT] FanFckinTastic** _(The Iron Queen)_
 - Between 8 June 2024 and 15 August 2024
+
 The reign of FanFckinTastic was relatively calm but not without challenges. During his rule, Kingdom 151 experienced a series of internal conflicts, mainly caused by disputes between clans. Although tense, many of these disagreements never became public, as the kingdom had always relied on shadow agents, diplomats who worked silently and strategically behind the scenes to resolve disputes and prevent escalation. These agents were crucial in ensuring that the conflicts did not turn into open wars, maintaining the kingdom’s stability and unity during times of tension.
 
 Towards the end of his reign, "troll" players began invading the kingdom, creating instability and disorder. Rumors circulated that these players might have been hired specifically to destabilize the kingdom, possibly by an influential player, with the goal of causing the fall of the Crown and regaining control of the power. However, these allegations were never confirmed and remain mere speculations about the events of that period.
