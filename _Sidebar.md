@@ -8,4 +8,4 @@
 
 > **Election End**: March 17, 2025, at Reset Time
 
-> **Elected King:** [UWA] Jamaica
+> **Elected King:** 
